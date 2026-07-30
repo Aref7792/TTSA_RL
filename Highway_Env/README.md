@@ -84,7 +84,7 @@ Both environments are part of the `highway_env` package.
 Three architectures are provided:
 
 ### **1. MM-DQN (Non-Spiking Baseline)**
-Standard deep Q-network working on BEV and LiDAR pseudo-image inputs.
+Standard deep Q-network working on BEV and radar/LiDAR pseudo-image inputs.
 
 ### **2. SSA — Standard Spiking Attention**
 A binary spiking model with standard spike-based attention.
