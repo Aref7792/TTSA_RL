@@ -24,7 +24,7 @@ The repository is structured as a minimal and reproducible implementation. The m
 
 ## Highway-Env Model Architecture and Training Hyperparameters
 
-The Highway-Env experiments use a multi-modal DQN architecture with bird’s-eye-view (BEV) and LiDAR observations, cross-attention fusion, and a discrete-action control setup in the Highway-Env simulator.
+The Highway-Env experiments use a multi-modal DQN architecture with bird’s-eye-view (BEV) and LiDAR/radar observations, cross-attention fusion, and a discrete-action control setup in the Highway-Env simulator.
 
 ---
 
