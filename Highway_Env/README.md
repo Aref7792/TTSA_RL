@@ -4,7 +4,7 @@ This repository contains the official implementation of the paper:
 
 **“A New Spiking Architecture for Multi-Modal Decision-Making in Autonomous Vehicles”**  
 
-The framework introduces a multi-modal spiking deep Q-network that integrates BEV camera representations and LiDAR-derived occupancy maps using novel spiking cross-attention mechanisms.
+The framework introduces a multi-modal spiking deep Q-network that integrates BEV camera representations and radar/LiDAR-derived occupancy maps using novel spiking cross-attention mechanisms.
 
 ---
 
