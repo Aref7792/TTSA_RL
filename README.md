@@ -13,7 +13,7 @@ For experimental evaluation, we use:
   For details about the reward function, observation space, and environment configuration, please refer to:  
   https://highway-env.farama.org/index.html
 
-The repository is structured as a minimal and reproducible implementation. The main functionality is provided through **two core code files**, which include:
+The repository is structured as a minimal and reproducible implementation. The main functionality is provided through **the core code file**, which include:
 
 - Model architecture and training pipeline  
 - Hyperparameter configuration  
