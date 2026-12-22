@@ -2,8 +2,7 @@
 
 This repository contains the official implementation of the paper:
 
-**“New Spiking Architecture for Multi-Modal Decision-Making in Autonomous Vehicles”**  
-*(submitted to ECCVW 2026)*
+**“New Spiking Architecture for Multi-Modal Decision-Making in Autonomous Vehicles”**
 
 This work introduces a spiking-based multi-modal deep reinforcement learning framework for autonomous driving decision-making. The proposed architecture integrates BEV and radar modalities and leverages neuromorphic computation to efficiently capture both spatial and temporal dynamics in complex traffic environments.
 
